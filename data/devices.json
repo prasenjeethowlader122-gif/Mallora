@@ -1,0 +1,13 @@
+{
+    "test-device": {
+        "type": "smartphone"
+    },
+    "d1": {
+        "platform": "ios",
+        "version": "15.4"
+    },
+    "d2": {
+        "platform": "android",
+        "version": "14"
+    }
+}
